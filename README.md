@@ -7,16 +7,12 @@ Aucune installation, aucun compte, aucune trace dans le système.
 Comment l'utiliser
 ------------------
 1. Copiez ce dossier où vous voulez : Bureau, Documents, clé USB, etc.
-2. Double-cliquez sur StatiX.exe.
+2. Double-cliquez sur StatiX-portable.exe.
 3. L'application s'ouvre directement, sans fenêtre console.
 
 Vous pouvez déplacer ou supprimer le dossier librement : tout ce dont
 StatiX a besoin se trouve ici, dans StatiX-portable.exe.
 
-Clic droit
-----------
-Le clic droit est désactivé dans cette version. Aucun menu contextuel
-ne s'ouvre, y compris sur les figures, les curseurs et les boutons.
 
 Contenu
 -------
@@ -81,33 +77,6 @@ Désinstaller
 Double-cliquez sur « Desinstaller.bat », ou lancez :
   powershell -ExecutionPolicy Bypass -File StatiX-Uninstall.ps1
 Vous pouvez aussi passer par Paramètres > Applications > StatiX.
-
-Fabriquer un installateur .exe avec NSIS (facultatif)
------------------------------------------------------
-Bonne nouvelle : StatiX-Setup.exe est DEJA fourni dans ce dossier.
-Vous n'avez rien a taper pour l'obtenir.
-
-Si vous voulez le refabriquer vous-meme :
-
-  * Facile : double-cliquez sur « Creer-Setup.bat ».
-    Il trouve NSIS tout seul et fabrique StatiX-Setup.exe.
-
-  * Sinon, depuis le menu Demarrer : NSIS > Compile NSIS Script,
-    puis choisissez le fichier installer.nsi de ce dossier.
-
-  * Dans un terminal, la commande simple « makensis installer.nsi »
-    peut afficher : 'makensis' n'est pas reconnu. Ce n'est pas une
-    erreur de votre part : NSIS n'est pas ajoute au chemin (PATH) de
-    Windows. Utilisez alors le chemin complet (telechargez NSIS depuis
-    https://nsis.sourceforge.io/Download si besoin) :
-
-      "C:\Program Files (x86)\NSIS\Bin\makensis.exe" installer.nsi
-
-    (sur certains PC : "C:\Program Files\NSIS\makensis.exe")
-
-  * Pour que la commande courte fonctionne a l'avenir, ajoutez
-    C:\Program Files (x86)\NSIS  a la variable PATH de Windows,
-    puis fermez et rouvrez le terminal.
 
 Le fichier StatiX-Setup.exe obtenu peut etre distribue tel quel.
 
