@@ -14,6 +14,34 @@ Vous pouvez déplacer ou supprimer le dossier librement : tout ce dont
 StatiX a besoin se trouve ici, dans StatiX-portable.exe.
 
 
+#######################################################
+
+StatiX — VERSION AVEC INSTALLATEUR
+==================================
+
+Cette version installe StatiX sur votre ordinateur et crée un raccourci
+sur le Bureau et dans le menu Démarrer. Le clic droit est désactivé.
+
+Installation en un geste (recommandé)
+-------------------------------------
+Double-cliquez sur « Installer.bat ».
+Une fenêtre s'ouvre brièvement, puis StatiX est installé. Appuyez sur une
+touche pour fermer la fenêtre. Le raccourci « StatiX » apparaît sur le
+Bureau. L'installation se fait pour votre utilisateur, sans droits
+d'administrateur.
+
+Désinstaller
+------------
+Double-cliquez sur « Desinstaller.bat », ou lancez :
+  powershell -ExecutionPolicy Bypass -File StatiX-Uninstall.ps1
+Vous pouvez aussi passer par Paramètres > Applications > StatiX.
+
+Le fichier StatiX-Setup.exe obtenu peut etre distribue tel quel.
+
+Où sont installés les fichiers
+------------------------------
+%LOCALAPPDATA%\StatiX\  (par exemple C:\Users\Vous\AppData\Local\StatiX)
+
 Contenu
 -------
 Rappels de cours (8 chapitres, dont les torseurs), exemples corrigés,
@@ -33,7 +61,6 @@ Nouveautés de la version 2.0
 - Flèches de force courtes et pointues, saviez-vous renouvelé.
 
 Les PDF sont enregistrés dans le dossier « exports » à côté de StatiX.exe.
-
 ------------------------------------------------------------
 StatiX — application pédagogique de statique (niveau 1/2STM-EST-BTS)
 Version 2.0 · Édition pédagogique enrichie
@@ -45,61 +72,12 @@ Auteur : Med Lemsyeh
 Licence gratuite : StatiX est distribué gratuitement sous licence libre.
 Vous pouvez l'utiliser, le copier et le partager librement, sans frais.
 ------------------------------------------------------------
-#######################################################
 
-StatiX — VERSION AVEC INSTALLATEUR
-==================================
+##############################
 
-Cette version installe StatiX sur votre ordinateur et crée un raccourci
-sur le Bureau et dans le menu Démarrer. Le clic droit est désactivé.
+Téléchargement
+---------------
 
-Installation en un geste (recommandé)
--------------------------------------
-Double-cliquez sur « Installer.bat ».
-Une fenêtre s'ouvre brièvement, puis StatiX est installé. Appuyez sur une
-touche pour fermer la fenêtre. Le raccourci « StatiX » apparaît sur le
-Bureau. L'installation se fait pour votre utilisateur, sans droits
-d'administrateur.
+[StatiX (portable)](https://github.com/MedLem-X/StatiX/releases/download/StatiX/StatiX-portable.exe)
 
-Fichiers fournis
-----------------
-- Installer.bat          : lance l'installation en un double-clic.
-- StatiX-Setup.ps1       : le script d'installation (utilisé par le .bat).
-- StatiX-Uninstall.ps1   : la désinstallation propre.
-- installer.nsi          : source pour fabriquer un vrai StatiX-Setup.exe
-                           avec NSIS (voir plus bas).
-- Creer-Setup.bat        : fabrique StatiX-Setup.exe en un double-clic.
-- StatiX-Setup.exe       : l'installateur tout pret, a distribuer.
-- StatiX.exe             : le programme installé.
-
-Désinstaller
-------------
-Double-cliquez sur « Desinstaller.bat », ou lancez :
-  powershell -ExecutionPolicy Bypass -File StatiX-Uninstall.ps1
-Vous pouvez aussi passer par Paramètres > Applications > StatiX.
-
-Le fichier StatiX-Setup.exe obtenu peut etre distribue tel quel.
-
-Où sont installés les fichiers
-------------------------------
-%LOCALAPPDATA%\StatiX\  (par exemple C:\Users\Vous\AppData\Local\StatiX)
-
-Nouveautés de la version 2.0
-----------------------------
-Thème clair / sombre mémorisé, export PDF des corrigés et figures, animation
-pas à pas, 23 exercices classés par chapitre et niveau, historique des scores,
-figures 3D, méthode des torseurs, flèches de force courtes et pointues et
-saviez-vous renouvelé. Les PDF sont écrits dans le dossier « exports » à côté
-du programme installé.
-
-------------------------------------------------------------
-StatiX — application pédagogique de statique (niveau 1/2STM-EST-BTS)
-Version 2.0 · Édition pédagogique enrichie
-
-Auteur : Med Lemsyeh
-         Ex professeur de conception mécanique au lycée Errazi d'el Jadida (Maroc)
-         Ressources pédagogiques : https://www.joussour.ma
-
-Licence gratuite : StatiX est distribué gratuitement sous licence libre.
-Vous pouvez l'utiliser, le copier et le partager librement, sans frais.
-------------------------------------------------------------
+[StatiX (setup)](https://github.com/MedLem-X/StatiX/releases/download/StatiX/StatiX-setup.exe)
