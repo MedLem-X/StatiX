@@ -78,6 +78,5 @@ Vous pouvez l'utiliser, le copier et le partager librement, sans frais.
 Téléchargement
 ---------------
 
-[StatiX.exe (portable)](https://github.com/MedLem-X/StatiX/releases/download/StatiX/StatiX-portable.exe)
+[Télécharger ici](https://github.com/MedLem-X/StatiX/releases/tag/StatiX)
 
-[StatiX-Setup.exe (setup)](https://github.com/MedLem-X/StatiX/releases/download/StatiX/StatiX-Setup.exe)
