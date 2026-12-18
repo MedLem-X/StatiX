@@ -71,6 +71,7 @@ Auteur : Med Lemsyeh
 
 Licence gratuite : StatiX est distribué gratuitement sous licence libre.
 Vous pouvez l'utiliser, le copier et le partager librement, sans frais.
+
 ------------------------------------------------------------
 
 ##############################
