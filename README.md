@@ -59,8 +59,8 @@ Nouveautés de la version 2.0
 - Figures 3D pour les moments et les centres de gravité.
 - Méthode de résolution par les torseurs.
 - Flèches de force courtes et pointues, saviez-vous renouvelé.
+- Les PDF sont enregistrés dans le dossier « exports » à côté de StatiX.exe.
 
-Les PDF sont enregistrés dans le dossier « exports » à côté de StatiX.exe.
 ------------------------------------------------------------
 StatiX — application pédagogique de statique (niveau 1/2STM-EST-BTS)
 Version 2.0 · Édition pédagogique enrichie
